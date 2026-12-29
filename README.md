@@ -1,6 +1,15 @@
 
 # Vikaspedia – Digital Safety Awareness
 
+<p align="center">
+  <a href="https://kumarraj0806.github.io/vikaspedia-digital-safety-uiux/">
+    <img src="https://img.shields.io/badge/Project-Website-2563EB?style=for-the-badge" alt="Project Website">
+  </a>
+  <a href="https://kumarraj0806.github.io/vikaspedia-digital-safety-uiux/task-3-uiux-redesign/03_Try_the_Design.html">
+    <img src="https://img.shields.io/badge/Interactive-Live_Demo-16A34A?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
+
 A Graphic Design and UI/UX project developed as part of the C-DAC Hyderabad internship assignment, focusing on digital safety awareness and online scam prevention.
 
 > **STOP. THINK. VERIFY. STAY SAFE ONLINE.**
